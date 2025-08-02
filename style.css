@@ -1,0 +1,38 @@
+body {
+  background-color: black;
+}
+
+.parent {
+
+  padding: 1%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;  
+}
+
+.children {
+  background-color: grey;
+  padding: 1%;
+  border-radius: 10px;
+  color: white;
+  flex: 1 1 auto;
+}
+
+.header {
+  position: sticky;
+  top: 0%;
+}
+
+.unique-child {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1 1 auto;
+  justify-content: center;
+  gap: 1em;
+}
+
+.img {
+  max-width: 55%;
+  flex-grow: 1; 
+  border-radius: 10px;
+}
